@@ -1,0 +1,7 @@
+#site-nav .navbar-brand {
+  letter-spacing: 0.02em;
+}
+
+.card.border-dashed {
+  border-style: dashed !important;
+}
